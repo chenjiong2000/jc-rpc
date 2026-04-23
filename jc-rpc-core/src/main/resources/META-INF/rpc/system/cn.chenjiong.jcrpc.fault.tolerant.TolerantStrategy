@@ -1,0 +1,4 @@
+failBack=cn.chenjiong.jcrpc.fault.tolerant.FailBackTolerantStrategy
+failFast=cn.chenjiong.jcrpc.fault.tolerant.FailFastTolerantStrategy
+failOver=cn.chenjiong.jcrpc.fault.tolerant.FailOverTolerantStrategy
+failSafe=cn.chenjiong.jcrpc.fault.tolerant.FailSafeTolerantStrategy

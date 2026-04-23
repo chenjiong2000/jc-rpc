@@ -1,0 +1,2 @@
+no=cn.chenjiong.jcrpc.fault.retry.NoRetryStrategy
+fixedInterval=cn.chenjiong.jcrpc.fault.retry.FixedIntervalRetryStrategy

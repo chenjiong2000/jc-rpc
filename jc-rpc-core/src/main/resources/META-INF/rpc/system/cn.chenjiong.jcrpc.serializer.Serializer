@@ -1,0 +1,4 @@
+jdk=cn.chenjiong.jcrpc.serializer.JdkSerializer
+hessian=cn.chenjiong.jcrpc.serializer.HessianSerializer
+json=cn.chenjiong.jcrpc.serializer.JsonSerializer
+kryo=cn.chenjiong.jcrpc.serializer.KryoSerializer

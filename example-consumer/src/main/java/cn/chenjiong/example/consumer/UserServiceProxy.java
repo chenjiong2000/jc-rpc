@@ -4,7 +4,7 @@ import cn.chenjiong.example.common.model.User;
 import cn.chenjiong.example.common.service.UserService;
 import cn.chenjiong.jcrpc.model.RpcRequest;
 import cn.chenjiong.jcrpc.model.RpcResponse;
-import cn.chenjiong.jcrpc.serializer.JDKSerializer;
+import cn.chenjiong.jcrpc.serializer.JdkSerializer;
 import cn.hutool.http.HttpRequest;
 import cn.hutool.http.HttpResponse;
 
@@ -15,7 +15,7 @@ public class UserServiceProxy implements UserService {
     @Override
     public User getUser(User user) {
         // 指定序列化器
-        JDKSerializer serializer = new JDKSerializer();
+        JdkSerializer serializer = new JdkSerializer();
 
         // 发请求
         RpcRequest rpcRequest = RpcRequest.builder()

@@ -1,0 +1,3 @@
+roundRobin=cn.chenjiong.jcrpc.loadbalancer.RoundRobinLoadBalancer
+random=cn.chenjiong.jcrpc.loadbalancer.RandomLoadBalancer
+consistentHash=cn.chenjiong.jcrpc.loadbalancer.ConsistentHashLoadBalancer
